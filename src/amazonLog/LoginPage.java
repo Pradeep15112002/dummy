@@ -8,6 +8,7 @@ public class LoginPage {
 	public static void main(String[] args) {
 		System.setProperty("webdriver.chrome.driver","C:\\Users\\periy\\eclipse-workspace\\ecliplide\\seleniumConn\\chromedriver\\chromedriver.exe");
 		driver =new ChromeDriver();
+		driver.quit();
 		
 	}
 
