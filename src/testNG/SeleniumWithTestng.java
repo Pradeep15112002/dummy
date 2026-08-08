@@ -14,11 +14,11 @@ public class SeleniumWithTestng {
 		System.setProperty("Webdriver.chrome.driver", "C:\\Users\\periy\\eclipse-workspace\\ecliplide\\seleniumConn\\chromedriver\\chromedriver.exe");
 		WebDriver driver = new ChromeDriver();
 		
-		//driver.get("https://www.google.com");
+		driver.get("https://www.google.com");
 		
 		
 		
-	driver.navigate().to("https://www.google.com")	;
+	//driver.navigate().to("https://www.google.com")	;
 	driver.manage().window().maximize();
 	WebElement search =driver.findElement(By.className("gLFyf"));
 	search.sendKeys("dhoni" + Keys.ENTER);

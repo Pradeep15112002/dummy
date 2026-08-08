@@ -33,8 +33,6 @@ public class SeleniumTemp {
 //WebElement element = driver.findElement(By.id("APjFqb"));
 //element.sendKeys("dhoni"+Keys.ENTER);
 By element =By.id("APjFqb");
-element.sendKeys("dhoni"+Keys.ENTER);
-
 
 
 
